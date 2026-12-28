@@ -13,7 +13,7 @@
 - 🧩 Solved 500+ DSA problems, mainly in Python
 - 💬 Ask me about Python, DSA, Linux and AWS
 - 🌱 Currently learning Docker, with Jenkins and GitLab next
-- 📫 Reach me at **YOUR_EMAIL**
+- 📫 Reach me at **sarveshsingh1812@gmail.com**
 
 ### Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarvesh-singh18/)
