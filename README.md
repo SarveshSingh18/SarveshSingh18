@@ -1,16 +1,39 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Sarvesh Singh Banner">
+</p>
 
-<!--
-**SarveshSingh18/SarveshSingh18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hey Everyone! 👋, I'm Sarvesh Singh</h1>
+<h3 align="center">Student · Software, Cloud & DevOps</h3>
 
-Here are some ideas to get you started:
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=SarveshSingh18&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Electronics and Communication Engineering (2023-2027), Jaypee Institute of Information Technology, Noida
+- 🧩 Solved 500+ DSA problems, mainly in Python
+- 💬 Ask me about Python, DSA, Linux and AWS
+- 🌱 Currently learning Docker, with Jenkins and GitLab next
+- 📫 Reach me at **YOUR_EMAIL**
+
+### Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarvesh-singh18/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SarveshSingh18)
+[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Sarvesh_Singh/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/sarvesh1_8)
+### Skills and Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+### Tools and Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+---
+
+### GitHub Stats
+![Metrics](github-metrics.svg)
