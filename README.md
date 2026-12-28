@@ -11,7 +11,7 @@
 
 - 🎓 B.Tech in Electronics and Communication Engineering (2023-2027), Jaypee Institute of Information Technology, Noida
 - 🧩 Solved 800+ DSA problems, mainly in Python
-- 💬 Ask me about Python, DSA, Linux and AWS
+- 💬 Ask me about C++, Python, DSA, Linux and AWS
 - 🌱 Currently learning Docker, with Jenkins and GitLab next
 - 📫 Reach me at **sarveshsingh1812@gmail.com**
 
