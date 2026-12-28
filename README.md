@@ -3,14 +3,14 @@
 </p>
 
 <h1 align="center">Hey Everyone! 👋, I'm Sarvesh Singh</h1>
-<h3 align="center">Student · Software, Cloud & DevOps</h3>
+<h3 align="center">Student · Software, AI/ML, Cloud & DevOps</h3>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=SarveshSingh18&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
 </p>
 
 - 🎓 B.Tech in Electronics and Communication Engineering (2023-2027), Jaypee Institute of Information Technology, Noida
-- 🧩 Solved 500+ DSA problems, mainly in Python
+- 🧩 Solved 800+ DSA problems, mainly in Python
 - 💬 Ask me about Python, DSA, Linux and AWS
 - 🌱 Currently learning Docker, with Jenkins and GitLab next
 - 📫 Reach me at **sarveshsingh1812@gmail.com**
@@ -25,6 +25,16 @@
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Python Libraries
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### Productivity Tools
+![MS Excel](https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge)
+![MS PowerPoint](https://img.shields.io/badge/MS%20PowerPoint-B7472A?style=for-the-badge)
 
 ### Tools and Platforms
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
